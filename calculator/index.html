@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator-Develop by Abdullah Khan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="calculator">
+    <input type="text" id="display" readonly>
+    <div class="buttons">
+        <button type="button" id="clearDisplay" onclick="clearDisplay()">AC</button>
+        <button type="button" id="ac" onclick="appendValue('%')">%</button>
+        <button type="button" id="ac" onclick="appendValue('/')">/</button>
+        <button type="button" id="ac" onclick="appendValue('+')">+</button>
+        <button type="button" id="button" onclick="appendValue('7')">7</button>
+        <button type="button" id="button" onclick="appendValue('8')">8</button>
+        <button type="button" id="button" onclick="appendValue('9')">9</button>
+        <button type="button" id="ac" onclick="appendValue('*')">*</button>
+        <button type="button" id="button" onclick="appendValue('4')">4</button>
+        <button type="button" id="button" onclick="appendValue('5')">5</button>
+        <button type="button" id="button" onclick="appendValue('6')">6</button>
+        <button type="button" id="ac" onclick="appendValue('-')">-</button>
+        <button type="button" id="button" onclick="appendValue('1')">1</button>
+        <button type="button" id="button" onclick="appendValue('2')">2</button>
+        <button type="button" id="button" onclick="appendValue('3')">3</button>
+        <button type="button" id="ac" onclick="appendValue('+')">+</button>
+        <button type="button" id="button" onclick="appendValue('00')">00</button>
+        <button type="button" id="button" onclick="appendValue('0')">0</button>
+        <button type="button" id="button" onclick="appendValue('.')">.</button>
+        <button type="button" id="ac" onclick="calculate()">=</button> 
+    </div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
